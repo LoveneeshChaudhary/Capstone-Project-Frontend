@@ -14,7 +14,7 @@ alias: {
 server: {
 proxy: {
 "/api": {
-target: "http://localhost:5000",
+target: "https://capstone-project-backend-6pvw.onrender.com",
 changeOrigin: true,
 secure: false,
 },
